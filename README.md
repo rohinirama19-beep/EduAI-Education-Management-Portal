@@ -1,12 +1,12 @@
-# 🎓 EduAI - AI-Powered Education Management Portal
+##🎓 EduAI - AI-Powered Education Management Portal
 
-### 🚀 Overview
+###🚀 Overview
 
 EduAI is an AI-powered Education Management Portal designed to help students, teachers, and administrators manage academic activities and make better academic decisions.
 
 The system analyzes attendance, assignments, examination performance, and course marks to identify academic risks and provide personalized recommendations.
 
-## 👥 User Roles
+####👥 User Roles
 
 ### 👨‍🎓 Student
 - View academic profile
@@ -21,7 +21,7 @@ The system analyzes attendance, assignments, examination performance, and course
 - Receive personalized recommendations
 - Get a 7-day recovery plan
 
-### 👩‍🏫 Teacher
+#### 👩‍🏫 Teacher
 - Select students and courses
 - Record attendance
 - Create assignments
@@ -30,7 +30,7 @@ The system analyzes attendance, assignments, examination performance, and course
 - View AI intervention alerts
 - Get recommended actions for at-risk students
 
-### 👨‍💼 Administrator
+###### 👨‍💼 Administrator
 - Manage students
 - Manage teachers
 - Manage courses
@@ -38,7 +38,7 @@ The system analyzes attendance, assignments, examination performance, and course
 - Generate AI academic reports
 - View student risk and recommendations
 
-## 🤖 AI Academic Intelligence
+####### 🤖 AI Academic Intelligence
 
 EduAI calculates an Academic Health Score using:
 
@@ -55,7 +55,7 @@ The AI can:
 - Generate teacher intervention alerts
 - Generate academic reports
 
-## 🛠️ Technology Stack
+##### 🛠️ Technology Stack
 
 - Python
 - Streamlit
@@ -63,7 +63,7 @@ The AI can:
 - Pandas
 - Plotly
 
-## 📁 Project Structure
+##### 📁 Project Structure
 
 ```text
 education-portal/
