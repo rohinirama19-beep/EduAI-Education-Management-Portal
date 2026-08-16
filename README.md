@@ -12,6 +12,7 @@ Password: 1234
 Admin
 Username: admin
 Password: 1234
+
 ###🚀 Overview
 
 EduAI is an AI-powered Education Management Portal designed to help students, teachers, and administrators manage academic activities and make better academic decisions.
